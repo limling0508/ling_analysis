@@ -1,2 +1,2 @@
-# ling_analysis
-## Hello :D
+# Ling Analysis
+## About the Project
